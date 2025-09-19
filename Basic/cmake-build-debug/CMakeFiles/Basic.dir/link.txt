@@ -1,0 +1,3 @@
+"C:\Program Files\JetBrains\CLion 2021.1.3\bin\cmake\win\bin\cmake.exe" -E rm -f CMakeFiles\Basic.dir/objects.a
+C:\mingw64\mingw64\bin\ar.exe cr CMakeFiles\Basic.dir/objects.a @CMakeFiles\Basic.dir\objects1.rsp
+C:\mingw64\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\Basic.dir/objects.a -Wl,--no-whole-archive -o Basic.exe -Wl,--out-implib,libBasic.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\Basic.dir\linklibs.rsp

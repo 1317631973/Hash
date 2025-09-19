@@ -1,0 +1,20 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+D:/study/Program/Hash/Basic/main.cpp
+stdio.h
+-
+iostream
+-
+stdlib.h
+-
+string.h
+-
+conio.h
+-
+
